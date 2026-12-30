@@ -15,10 +15,10 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Build CATLAVAN
-        run: dotnet publish CATLAVAN_CLIENT/CATLAVAN_CLIENT.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true
+        run: dotnet publish "CATLAVAN_CLIENT - КЛИЕНТ/CATLAVAN_CLIENT.csproj" -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
           name: CATLAVAN-EXE
-          path: CATLAVAN_CLIENT/bin/Release/net8.0-windows/win-x64/publish/
+          path: "CATLAVAN_CLIENT - КЛИЕНТ/bin/Release/net8.0-windows/win-x64/publish/"
