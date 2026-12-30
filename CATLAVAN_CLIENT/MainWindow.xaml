@@ -1,0 +1,81 @@
+<Window x:Class="CATLAVAN_CLIENT.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CATLAVAN CLIENT" Height="620" Width="980"
+        WindowStartupLocation="CenterScreen"
+        Background="#0B0910" Foreground="White">
+    <Grid Margin="28">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <DockPanel>
+            <StackPanel>
+                <TextBlock Text="CATLAVAN" FontSize="30" FontWeight="Bold"
+                           Foreground="#B783FF" />
+                <TextBlock Text="CLIENT  /  MINECRAFT" Foreground="#8E829D"
+                           FontSize="11" Margin="2,2,0,0"/>
+            </StackPanel>
+            <Border DockPanel.Dock="Right" Background="#21172E" CornerRadius="12"
+                    Padding="14,8" VerticalAlignment="Center">
+                <TextBlock Text="WINDOWS 11" Foreground="#D7BFFF" FontSize="11"/>
+            </Border>
+        </DockPanel>
+
+        <Grid Grid.Row="1" Margin="0,30,0,22">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.5*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Border Background="#15111C" CornerRadius="22" Padding="30" Margin="0,0,16,0">
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Text="WELCOME BACK" Foreground="#A99DB8"
+                               FontSize="12" FontWeight="SemiBold"/>
+                    <TextBlock Text="Your game.&#10;Your rules." FontSize="42"
+                               FontWeight="Bold" Margin="0,12,0,8"/>
+                    <TextBlock Text="CATLAVAN CLIENT — персональный лаунчер Minecraft."
+                               Foreground="#A99DB8" TextWrapping="Wrap" FontSize="14"/>
+                    <Button x:Name="LaunchButton" Content="ОТКРЫТЬ MINECRAFT LAUNCHER"
+                            Click="LaunchButton_Click" Height="54" Margin="0,34,0,0"
+                            Background="#8B45E8" Foreground="White" BorderThickness="0"
+                            FontWeight="Bold" Cursor="Hand"/>
+                    <TextBlock x:Name="StatusText" Text="Готов к запуску"
+                               Foreground="#BFA4E8" Margin="2,12,0,0" FontSize="12"/>
+                </StackPanel>
+            </Border>
+            <StackPanel Grid.Column="1">
+                <Border Background="#15111C" CornerRadius="18" Padding="22" Margin="0,0,0,14">
+                    <StackPanel>
+                        <TextBlock Text="GAME VERSION" Foreground="#A99DB8" FontSize="11"/>
+                        <TextBlock Text="1.21.11" FontSize="28" FontWeight="Bold" Margin="0,8,0,0"/>
+                        <TextBlock Text="Minecraft Java Edition" Foreground="#A99DB8" FontSize="12"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="#15111C" CornerRadius="18" Padding="22" Margin="0,0,0,14">
+                    <StackPanel>
+                        <TextBlock Text="CLIENT STATUS" Foreground="#A99DB8" FontSize="11"/>
+                        <TextBlock Text="LAUNCHER PREVIEW" Foreground="#C69AFF"
+                                   FontSize="17" FontWeight="Bold" Margin="0,8,0,0"/>
+                        <TextBlock Text="Игровые модули будут подключены отдельно."
+                                   Foreground="#A99DB8" FontSize="12" TextWrapping="Wrap"
+                                   Margin="0,6,0,0"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="#21172E" CornerRadius="18" Padding="22">
+                    <StackPanel>
+                        <TextBlock Text="CATLAVAN" Foreground="#D7BFFF" FontSize="11"/>
+                        <TextBlock Text="BLACK / PURPLE" FontSize="17"
+                                   FontWeight="Bold" Margin="0,8,0,0"/>
+                        <TextBlock Text="Custom launcher interface" Foreground="#A99DB8"
+                                   FontSize="12"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+        <DockPanel Grid.Row="2">
+            <TextBlock Text="CATLAVAN CLIENT" Foreground="#756A80" FontSize="11"/>
+            <TextBlock DockPanel.Dock="Right" Text="BUILD 0.1.0" Foreground="#756A80" FontSize="11"/>
+        </DockPanel>
+    </Grid>
+</Window>
