@@ -1,5 +1,5 @@
 
-name: Build CATLAVAN Windows EXE
+name: Сборка CATLAVAN Windows EXE
 
 on:
   workflow_dispatch:
